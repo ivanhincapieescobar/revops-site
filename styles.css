@@ -549,6 +549,29 @@ header {
     font-weight: 700;
 }
 
+/* ── SERVICE CARD LINKS ── */
+.service-link {
+    display: block;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.card-link-text {
+    display: block;
+    margin-top: 1.25rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--accent);
+    opacity: 0;
+    transform: translateX(-8px);
+    transition: opacity var(--transition), transform var(--transition);
+}
+
+.service-link:hover .card-link-text {
+    opacity: 1;
+    transform: translateX(0);
+}
+
 /* ============================================================
    TESTIMONIALS
    ============================================================ */
